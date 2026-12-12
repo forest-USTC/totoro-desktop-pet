@@ -1,0 +1,45 @@
+# ── 依赖与构建产物 ────────────────────────────────────────────
+# （build/ 不忽略：那里放打包资源 icon.icns / extend.plist / make-icon.py）
+node_modules/
+dist/
+out/
+build/icon.iconset/
+
+# ── 本地杂项备份 ─────────────────────────────────────────────
+_asset_repair_backup_*/
+_qa_contact_sheets/
+# 唤醒词可行性验证的临时目录（下载的完整模型 + TTS 样本，约 90MB）
+_kws_spike/
+
+# ── PyInstaller / 像素动画生成实验的运行输出（体积大、与本项目无关）──
+*_run/
+totoro_pet_run/
+totoro_pixel_pet_run/
+*.spec
+
+# ── Python 缓存与虚拟环境 ─────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ── 原始动画帧 dump（仅作素材留档；App 实际加载的是 assets/）──────
+像素龙猫动作帧/
+
+# ── 环境变量与密钥 ────────────────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+# 本地配置（含 Kimi API Key）——只提交 config.example.json
+config.json
+
+# ── 日志与系统文件 ────────────────────────────────────────────
+*.log
+.DS_Store
+
+# 根目录零散导出帧（素材草稿，不入库）
+/frame_05*.png
+
+# 本地留档：复刻过程记录（含第三方来源信息，不入库）
+RECONSTRUCTION.md
